@@ -89,7 +89,7 @@ def main():
              struct.unpack("<I",data[4:8])[0]==0x01000007)
         r=run("vtool","-show-build",str(exe))
         print("vtool:",r.stdout.strip().replace("\n"," | "))
-        gate("vtool-minos",f"minos {MINOS}" in r.stdout)
+        gate("vtool-minos",f"minos {MINOS}" in r.stdout or f"version {MINOS}" in r.stdout)
         r=run("otool","-L",str(exe))
         gate("links-iobluetooth","IOBluetooth" in r.stdout)
     def build_zip(path):
