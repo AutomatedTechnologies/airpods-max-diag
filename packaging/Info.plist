@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>AirPods Max Diagnostics</string>
+	<key>CFBundleDisplayName</key>
+	<string>AirPods Max Diagnostics</string>
+	<key>CFBundleExecutable</key>
+	<string>AirPodsMaxDiag</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.detroitautomationacademy.airpodsmaxdiag</string>
+	<key>CFBundleShortVersionString</key>
+	<string>apd-test-8</string>
+	<key>CFBundleVersion</key>
+	<string>apd-test-8</string>
+	<key>CFBundleGetInfoString</key>
+	<string>AirPods Max Diagnostics apd-test-8</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleIconFile</key>
+	<string>AirPodsMaxDiag</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>10.13</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Voice control listens for six spoken commands (run diagnostics, read the report, connection status, restart guidance, help, stop). Audio is not recorded or sent anywhere by this app.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Voice control recognizes six spoken commands on this Mac. No audio leaves the device through this app.</string>
+	<key>NSAppleScriptEnabled</key>
+	<true/>
+	<key>OSAScriptingDefinition</key>
+	<string>AirPodsMaxDiag.sdef</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright 2026 Detroit Automation Academy. AirPods Max is a trademark of Apple Inc.; this utility is not affiliated with or endorsed by Apple Inc.</string>
+	<key>com.detroitautomationacademy.audit</key>
+	<dict>
+		<key>Disassembled</key>
+		<true/>
+		<key>Scanned</key>
+		<true/>
+		<key>Recompiled</key>
+		<true/>
+		<key>Authority</key>
+		<string>Detroit Automation Academy</string>
+		<key>Date</key>
+		<string>2026-12-22</string>
+	</dict>
+</dict>
+</plist>

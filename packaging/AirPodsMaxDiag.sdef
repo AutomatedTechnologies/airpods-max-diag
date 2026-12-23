@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dictionary SYSTEM "file://localhost/System/Library/DTDs/sdef.dtd">
+<dictionary title="AirPods Max Diagnostics">
+  <suite name="AirPods Max Diagnostics Suite" code="APDm"
+         description="Diagnostic commands. On macOS 12+, invoke from Shortcuts (Run AppleScript) and trigger by Siri voice.">
+    <command name="run diagnostics" code="APDmrndi"
+             description="Run the full diagnostic probe pass.">
+      <cocoa class="APDRunDiagnosticsCommand"/>
+      <result type="text" description="Status text."/>
+    </command>
+    <command name="read aloud" code="APDmrdal"
+             description="Speak the current diagnostic summary aloud.">
+      <cocoa class="APDReadAloudCommand"/>
+      <result type="text" description="Status text."/>
+    </command>
+    <command name="connection status" code="APDmcnst"
+             description="Bluetooth link status, signal, drops and reconnects.">
+      <cocoa class="APDConnectionStatusCommand"/>
+      <result type="text" description="Status text."/>
+    </command>
+  </suite>
+</dictionary>

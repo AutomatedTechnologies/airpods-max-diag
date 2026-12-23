@@ -1,0 +1,21 @@
+{
+  "_draft": {
+    "note": "Staged JavaDistro catalogue update for existing app airpods-max-diag. sizeBytes/sha256/downloadURL filled at publish from CI artifact bytes, never invented. Census number assigned at publish (head 0170 at 2026-12-21 record; PadCheck 0171 + ZeroEnvelope 0172 staged unpublished ahead of this). Publish needs Justin present for GitHub write cards.",
+    "prepared": "2026-12-22",
+    "status": "STAGED \u2014 NOT PUBLISHED"
+  },
+  "bundleId": "com.detroitautomationacademy.airpodsmaxdiag",
+  "category": "Utilities",
+  "description": "AirPods Max Diagnostics apd-test-8: diagnose and recover a non-responsive AirPods Max (Lightning) \u2014 USB enumeration/power, CoreAudio presence, Bluetooth pairing/link, branching verdict, guided restart/factory-reset, Restart Services. New: Bluetooth link-stability monitor (IOBluetooth RSSI band + smoothing, drop/reconnect counters, exponential-backoff reconnect, flap and stale-link detection) and voice interaction (in-app voice control with six spoken commands, spoken diagnostic readout, AppleScript commands for Shortcuts/Siri voice on macOS 12+; SiriKit/App Intents honestly not claimed at the 10.13 floor). Native Objective-C x86_64, macOS 10.13+, ad-hoc signed, not notarized \u2014 right-click Open on first launch. Source included. AirPods Max is a trademark of Apple Inc.; not affiliated or endorsed, nominative use, no Apple assets. Status testing.",
+  "downloadURL": null,
+  "id": "airpods-max-diag",
+  "license": "Academy License (revocable)",
+  "minMacOS": "10.13",
+  "name": "AirPods Max Diagnostics",
+  "sha256": null,
+  "sizeBytes": null,
+  "sourceURL": "https://github.com/AutomatedTechnologies/airpods-max-diag",
+  "status": "testing",
+  "tagline": "Diagnose and recover a non-responsive AirPods Max (Lightning) \u2014 USB, Bluetooth link stability, voice control and spoken readout.",
+  "version": "apd-test-8"
+}
